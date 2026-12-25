@@ -12,8 +12,8 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2026-12-24 08:43+0000\n"
-"PO-Revision-Date: 2026-12-18 17:26+0000\n"
-"Last-Translator: iv3cvn <ricentis@gmail.com>\n"
+"PO-Revision-Date: 2026-12-26 17:26+0000\n"
+"Last-Translator: Luca <lucabennati1996@gmail.com>\n"
 "Language-Team: Italian <https://translate.wavelog.org/projects/wavelog/main-"
 "translation/it/>\n"
 "Language: it_IT\n"
@@ -4372,7 +4372,7 @@ msgstr ""
 
 #: application/controllers/User.php:1511
 msgid "Direct login is disabled. Please use the SSO option to log in."
-msgstr ""
+msgstr "L'accesso diretto è disabilitato. Usa l'opzione SSO per accedere."
 
 #: application/controllers/User.php:1515
 msgid ""
@@ -4895,7 +4895,7 @@ msgstr "serie di %d giorni"
 #, php-format
 msgid "%s / %s day"
 msgid_plural "%s / %s days"
-msgstr[0] "%s / %s giorni"
+msgstr[0] "%s / %s giorno"
 msgstr[1] "%s / %s giorni"
 
 #: application/models/Achievements_model.php:195
@@ -4959,7 +4959,7 @@ msgstr "Tripletta"
 #, php-format
 msgid "%s / 3 mode"
 msgid_plural "%s / 3 modes"
-msgstr[0] "%s / 3 modi"
+msgstr[0] "%s / 3 modo"
 msgstr[1] "%s / 3 modi"
 
 #: application/models/Achievements_model.php:255
@@ -5085,7 +5085,7 @@ msgstr "Completato il"
 #, php-format
 msgid "%s / %s band"
 msgid_plural "%s / %s bands"
-msgstr[0] "%s / %s bande"
+msgstr[0] "%s / %s banda"
 msgstr[1] "%s / %s bande"
 
 #: application/models/Achievements_model.php:387
@@ -14836,7 +14836,7 @@ msgstr[1] "%d giorni"
 #: application/views/statistics/index.php:119
 #: application/views/statistics/index.php:164
 msgid "Unique callsigns"
-msgstr "Chiamate uniche"
+msgstr "Singoli call"
 
 #: application/views/dashboard/index.php:371
 msgid "View QSO"
@@ -24486,6 +24486,8 @@ msgid ""
 "How many past QSOs with a callsign are checked for name, QTH, locator etc. 0 "
 "= callbook only (if configured)."
 msgstr ""
+"Quanti QSO precedenti con un nominativo vengono controllati per nome, QTH, "
+"locator ecc. 0 = solo callbook (se configurato)."
 
 #: application/views/user/edit.php:501
 msgid ""
